@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pymongo[srv]
+pydantic
+python-dotenv
+google-genai
+
